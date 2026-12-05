@@ -1,9 +1,31 @@
 # Changelog
 
+## 2026-12-03
+
+### 🔧 Changed
+
+- **`/confirmation-inscription`** : nouvelle VSL compressée (`/videos/funnel-confirm.mp4`, 720p, ~65 Mo, 8 min 54) à la place de l’ancien fichier Systeme.io ; poster mis à jour.
+
+## 2026-11-28
+
+### 🐛 Fixed
+
+- **Mail 07bis** : le bouton sous l'épisode 2 renvoyait vers la vidéo 1, avec le même texte. Il va sur `/video-02`.
+- **Liens vidéo** : `/video-02` porte `max=2`, `/video-03` porte `max=3`.
+
+## 2026-11-26
+
+### 🔧 Changed
+
+- **Mails de mission** : le passeport visage est rappelé sur les missions 1, 3, 6 et le jour J. La carte des muscles de la mission 1 reste. Le tirage au sort dit `%WEBINARDAY%`.
+- **Mail 06** : la vidéo des lobbies reste sur `/video-01`. Une vidéo n'est pas une mission.
+
 ## 2026-11-25
 
 ### 🔧 Changed
 
+- **Mails de mission** : le bouton va sur `https://atelier.yogyface.fr/mission/1` (2, 3, 5, 6), avec la query lead.
+- **Mail mission 1** : un lien vide d’ActiveCampaign soulignait tout le début. Il est retiré, ainsi que les mêmes liens vides dans les autres mails.
 - **Upsell** : les deux extraits du guide ont les deux tiers du bas floutés.
 - **Upsell** : montage en éventail devant les extraits, pour montrer les 21 pages.
 - **Upsell** : les deux pages nettes sont retirées. Les 21 pages restent en fond, floues.

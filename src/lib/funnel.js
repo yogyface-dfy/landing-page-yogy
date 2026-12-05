@@ -161,9 +161,10 @@ export const ATELIER_CONTACT = {
   label: 'YoGyFace',
 }
 
-export const CONFIRM_VIDEO_SRC = `${CF}/6910b53c95f74_VALITADIONINSCRIPTIONSANSALICIA.mp4`
+// VSL confirmation (compressée localement) — remplace l’ancien hébergement Systeme.io.
+export const CONFIRM_VIDEO_SRC = '/videos/funnel-confirm.mp4'
 export const CONFIRM_VIDEO_POSTER = '/videos/funnel-confirm.webp'
-export const CONFIRM_VIDEO_DURATION = '5 min 55'
+export const CONFIRM_VIDEO_DURATION = '8 min 54'
 /** Quiz Custom One (override possible via VITE_CONFIRM_QUIZ_URL). */
 export const CONFIRM_QUIZ_URL = String(
   import.meta.env.VITE_CONFIRM_QUIZ_URL || 'https://quiz.yogyface.fr/embed/86mk2x6zqy',
