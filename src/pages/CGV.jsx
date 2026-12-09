@@ -17,7 +17,7 @@ export default function CGV() {
         <h1 className="animate-on-scroll font-display text-[clamp(2rem,5vw,3.5rem)] font-black tracking-tighter text-noir mb-4">
           CONDITIONS GÉNÉRALES DE VENTE — YoGyFace Studio
         </h1>
-        <p className="text-gris text-sm mb-12">Version du 1 Octobre 2026</p>
+        <p className="text-gris text-sm mb-12">YoGyFace Studio — Programme de Yoga du Visage</p>
 
         <div className="space-y-10 text-[15px] text-gris leading-relaxed break-words">
           <div>

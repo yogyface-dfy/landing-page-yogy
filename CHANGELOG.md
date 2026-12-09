@@ -5,6 +5,7 @@
 ### 🔧 Changed
 
 - **CGV** : version du 1 octobre 2026 (vendeur YGF LLC détaillé, rétractation liée à l’envoi du diagnostic, garantie commerciale 10 ter, médical, données, médiation). Lien VIP `#offres-vip` retiré (article 3 bis disparu).
+- **CGV** : date de version retirée de l’affichage public.
 
 ## 2026-12-03
 
