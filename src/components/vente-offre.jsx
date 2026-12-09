@@ -1493,7 +1493,7 @@ export default function VenteOffre({ variant, lecture = false }) {
             <p className="text-center text-gris/40 text-[11px] mt-5">
               * Offre soumise à conditions.{" "}
               <Link
-                to="/cgv#offres-vip"
+                to="/cgv"
                 className="underline hover:text-corail"
               >
                 Voir les CGV
