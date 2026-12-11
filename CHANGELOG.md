@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11
+
+### 🔧 Changed
+
+- **Upsell** : désactivé (`UPSELL_ENABLED = false`) — checkout Studio → confirmation directe.
+
 ## 2026-12-09
 
 ### 🔧 Changed

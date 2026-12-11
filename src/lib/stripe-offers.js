@@ -148,7 +148,7 @@ export function purchaseContentName(plan) {
 }
 
 /** false = après checkout Studio, confirmation directe. true = /vente-upsell. */
-export const UPSELL_ENABLED = true;
+export const UPSELL_ENABLED = false;
 
 /** Studio (/vente, /vente-6x, /vente-10x) → guide. Pas VIP. */
 export function shouldShowUpsell(plan) {
